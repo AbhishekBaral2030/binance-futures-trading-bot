@@ -1,0 +1,20 @@
+2026-06-08 12:35:30,509 - trading_bot - INFO - BinanceFuturesClient initialized (Testnet).
+2026-06-08 12:35:31,656 - trading_bot - INFO - Successfully pinged Binance Futures Testnet.
+2026-06-08 12:35:31,656 - trading_bot - DEBUG - Sending order request with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-08 12:35:32,354 - trading_bot - ERROR - Binance API Error (Code 401): Invalid API-key, IP, or permissions for action
+2026-06-08 12:40:32,344 - trading_bot - INFO - BinanceFuturesClient initialized (Testnet).
+2026-06-08 12:40:35,870 - trading_bot - INFO - Successfully pinged Binance Futures Testnet.
+2026-06-08 12:40:35,870 - trading_bot - DEBUG - Sending order request with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-08 12:40:36,348 - trading_bot - ERROR - Binance API Error (Code 401): Invalid API-key, IP, or permissions for action
+2026-06-08 12:41:39,868 - trading_bot - INFO - BinanceFuturesClient initialized (Testnet).
+2026-06-08 12:41:40,991 - trading_bot - INFO - Successfully pinged Binance Futures Testnet.
+2026-06-08 12:41:40,992 - trading_bot - DEBUG - Sending order request with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-08 12:41:41,191 - trading_bot - ERROR - Binance API Error (Code 401): Invalid API-key, IP, or permissions for action
+2026-06-08 12:46:22,576 - trading_bot - INFO - BinanceFuturesClient initialized (Testnet).
+2026-06-08 12:46:23,743 - trading_bot - INFO - Successfully pinged Binance Futures Testnet.
+2026-06-08 12:46:23,743 - trading_bot - DEBUG - Sending order request with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-08 12:46:23,991 - trading_bot - INFO - Order successfully placed. Response: {'orderId': 14483223511, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ375749db92384a36aafc12', 'price': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780902983051}
+2026-06-08 12:48:26,392 - trading_bot - INFO - BinanceFuturesClient initialized (Testnet).
+2026-06-08 12:48:27,564 - trading_bot - INFO - Successfully pinged Binance Futures Testnet.
+2026-06-08 12:48:27,564 - trading_bot - DEBUG - Sending order request with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 90000.0, 'timeInForce': 'GTC'}
+2026-06-08 12:48:27,862 - trading_bot - INFO - Order successfully placed. Response: {'orderId': 14483317678, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa33f30cf1c0ccfd057ad5c', 'price': '90000.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780903106857}
